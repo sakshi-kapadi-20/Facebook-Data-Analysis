@@ -15,9 +15,8 @@ This project analyzes Facebook post performance data to understand what type of 
 
 ## Files
 
-- `Facebook-Data-Cleaning.ipynb` - Data cleaning steps
-- `Facebook-Data-Visualization.ipynb` - Charts and graphs
+- `Facebook-Data-Visualizations.ipynb` -Data Cleaning + Charts and Graphs
 - `dataset_Facebook.csv` - Original dataset
 
 ## Tools Used
-Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
+Python,NumPy, Pandas, Matplotlib, Seaborn, Jupyter Notebook
